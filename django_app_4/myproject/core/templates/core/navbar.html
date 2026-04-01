@@ -1,0 +1,53 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Django App</title>
+</head>
+<body style="margin:0; font-family:Arial, Helvetica, sans-serif;">
+
+<nav style="background:#111827; padding:15px 30px; box-shadow:0 2px 8px rgba(0,0,0,0.15); position:fixed; width:97%;">
+  <div style="display:flex; justify-content:space-between; align-items:center;">
+    
+    <a href="#" 
+       style="color:white; font-size:22px; font-weight:bold; text-decoration:none;">
+       MyApp
+    </a>
+
+    <ul style="list-style:none; display:flex; gap:25px; margin:0; padding:0;">
+        <li>
+            <a href="" 
+               style="color:#e5e7eb; text-decoration:none; font-size:16px;">
+               Home
+            </a>
+        </li>
+        <li>
+            <a href="/users" 
+               style="color:#e5e7eb; text-decoration:none; font-size:16px;">
+               Users
+            </a>
+        </li>
+        <li>
+            <a href="/services" 
+               style="color:#e5e7eb; text-decoration:none; font-size:16px;">
+               Services
+            </a>
+        </li>
+        <li>
+            <a href="/contact" 
+               style="color:#e5e7eb; text-decoration:none; font-size:16px;">
+               Contact
+            </a>
+        </li>
+    </ul>
+
+  </div>
+</nav>
+
+<div style="padding:30px;">
+{% block content %}
+{% endblock %}
+</div>
+
+</body>
+</html>

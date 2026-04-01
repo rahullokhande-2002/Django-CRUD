@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+    {% load static %}
+    {% block css %}{% endblock %}
+</head>
+
+<body style="margin:0; padding-bottom:120px;">
+
+{% include 'core/navbar.html' %}
+
+{% block content %}
+{% endblock %}
+
+{% include 'core/footer.html' %}
+
+</body>
+</html>

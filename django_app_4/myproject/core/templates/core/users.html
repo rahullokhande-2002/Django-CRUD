@@ -1,0 +1,54 @@
+{% extends "core/base.html" %}
+{% load static %}
+
+{% block content %}
+
+<h2 style="text-align:center; margin-bottom:20px;">Users List</h2>
+
+<table style="width:100%; border-collapse:collapse; font-family:Arial, sans-serif; box-shadow:0 0 10px rgba(0,0,0,0.1);">
+
+<thead>
+<tr style="background:#2563eb; color:white; text-align:left;">
+
+{% comment %} <th style="padding:12px;">ID</th> {% endcomment %}
+<th style="padding:12px;">Username</th>
+<th style="padding:12px;">Email</th>
+<th style="padding:12px;">Password</th>
+<th style="padding:12px;">Phone</th>
+<th style="padding:12px;">Action</th>
+
+</tr>
+</thead>
+
+<tbody>
+{% for x in data %}
+<tr style="border-bottom:1px solid #ddd;">
+    {% comment %} <td style="padding:12px;">{{ x.id }}</td> {% endcomment %}
+<td style="padding:12px;">{{ x.username }}</td>
+<td style="padding:12px;">{{ x.email }}</td>
+<td style="padding:12px;">{{ x.password }}</td>
+<td style="padding:12px;">{{ x.phone }}</td>
+
+<td style="padding:12px;">
+    
+
+<a href="{% url 'edit' x.id  %}" 
+style="background:#16a34a; color:white; padding:6px 12px; text-decoration:none; border-radius:5px; margin-right:5px;">
+Edit
+</a>
+
+<a href="{% url 'delete' x.id  %}" 
+style="background:#dc2626; color:white; padding:6px 12px; text-decoration:none; border-radius:5px;">
+Delete
+</a>
+
+</td>
+
+
+</tr>
+{% endfor %}
+</tbody>
+
+</table>
+
+{% endblock %}
